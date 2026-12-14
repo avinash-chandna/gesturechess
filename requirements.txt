@@ -1,0 +1,7 @@
+# GestureChess runtime dependencies.
+# Versions below are the ones used for the tested Python 3.14 build.
+pygame-ce==2.5.8
+opencv-python==5.1.0
+mediapipe==1.2.3
+python-chess==1.11.2
+numpy==2.5.5
